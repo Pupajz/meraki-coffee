@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervace | Meraki Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="reservation-page">
+
+    <header class="main-header">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Meraki<span>.</span></a></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html#kavarna">O kavárně</a></li>
+                    <li><a href="menu.html">Nabídka</a></li>
+                    <li><a href="index.html#kontakt">Kontakt</a></li>
+                    <li><a href="index.html" class="back-link">← Zpět na hlavní web</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="reservation-content">
+        <div class="container-small">
+            
+            <div class="menu-page-header">
+                <span class="section-label">Těšíme se na vás</span>
+                <h2>Rezervujte si svůj stůl</h2>
+                <div class="accent-line center"></div>
+                <p style="text-align: center; color: var(--text-muted); margin-top: 20px;">Vyplňte prosím formulář níže a my vám rezervaci co nejdříve potvrdíme.</p>
+            </div>
+
+            <div class="reservation-form-wrapper framed-section">
+                <form action="#" method="POST">
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="name">Jméno a příjmení</label>
+                        <input type="text" id="name" name="Jméno" class="form-control" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="email">E-mail</label>
+                            <input type="email" id="email" name="Email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="Telefon" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="date">Datum</label>
+                            <input type="date" id="date" name="Datum" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="time">Čas</label>
+                            <input type="time" id="time" name="Čas" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="guests">Počet osob</label>
+                            <input type="number" id="guests" name="Počet_osob" min="1" max="20" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="message">Poznámka (např. dětská židlička, kočárek...)</label>
+                        <textarea id="message" name="Poznámka" class="form-control"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-filled btn-submit">Odeslat žádost o rezervaci</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-flex">
+            <div class="logo"><a href="index.html">Meraki<span>.</span></a></div>
+            <p>© 2026 Meraki Coffee Ostrava. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
